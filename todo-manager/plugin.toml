@@ -1,0 +1,16 @@
+
+[plugin]
+id = "todo-manager"
+name = "Todo Manager"
+version = "1.0.0"
+description = "Gestionnaire de tâches intégré au chat AppDock."
+authors = ["AppDock Community"]
+license = "MIT"
+entry = "main.rhai"
+
+[compat]
+api = "^1"
+appdock = ">=0.3.0"
+
+[permissions]
+request = ["storage"]

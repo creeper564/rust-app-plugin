@@ -1,0 +1,16 @@
+
+[plugin]
+id = "quick-notes"
+name = "Quick Notes"
+version = "1.0.0"
+description = "Bloc-notes rapide intégré à AppDock."
+authors = ["AppDock Community"]
+license = "MIT"
+entry = "main.rhai"
+
+[compat]
+api = "^1"
+appdock = ">=0.3.0"
+
+[permissions]
+request = ["storage", "ui.notify"]

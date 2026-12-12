@@ -1,0 +1,15 @@
+[plugin]
+id = "clipboard-history"
+name = "Clipboard History"
+version = "1.0.0"
+description = "Historique des textes copiés via les commandes du plugin."
+authors = ["AppDock Community"]
+license = "MIT"
+entry = "main.rhai"
+
+[compat]
+api = "^1"
+appdock = ">=0.3.0"
+
+[permissions]
+request = ["storage", "clipboard"]

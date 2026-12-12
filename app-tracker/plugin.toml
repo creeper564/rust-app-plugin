@@ -1,0 +1,16 @@
+
+[plugin]
+id = "app-tracker"
+name = "App Tracker"
+version = "1.0.0"
+description = "Mémorise les dernières applications lancées."
+authors = ["AppDock Community"]
+license = "MIT"
+entry = "main.rhai"
+
+[compat]
+api = "^1"
+appdock = ">=0.3.0"
+
+[permissions]
+request = ["storage", "apps.read"]

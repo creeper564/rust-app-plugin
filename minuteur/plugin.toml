@@ -1,0 +1,15 @@
+[plugin]
+id = "minuteur"
+name = "Minuteur"
+version = "1.0.0"
+description = "Prépare des durées de concentration."
+authors = ["AppDock Community"]
+license = "MIT"
+entry = "main.rhai"
+
+[compat]
+api = "^1"
+appdock = ">=0.3.0"
+
+[permissions]
+request = ["storage"]
