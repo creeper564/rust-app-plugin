@@ -1,0 +1,92 @@
+{
+  "plugins": [
+    {
+      "id": "password-generator",
+      "name": "Password Generator",
+      "version": "1.0.0",
+      "description": "Conseils et outils autour des mots de passe",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/password-generator.zip",
+      "sha256": "b55eeb5ed8690309a2201d33eb599627b13c62576bf42897d7064025cbb09260"
+    },
+    {
+      "id": "system-monitor",
+      "name": "System Monitor",
+      "version": "1.0.0",
+      "description": "Informations sur le système",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/system-monitor.zip",
+      "sha256": "47f38ddc3cac40929655c521bd9fe4e33afb0752a3103139152599a4a97a3041"
+    },
+    {
+      "id": "app-updater",
+      "name": "App Updater",
+      "version": "1.0.0",
+      "description": "Informations sur les mises à jour d’AppDock et des plugins",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/app-updater.zip",
+      "sha256": "841631f70c95430a630a5293dc4f8cb11689686528c9df0f502533664af24ab1"
+    },
+    {
+      "id": "translator",
+      "name": "Translator",
+      "version": "1.0.0",
+      "description": "Traduction de texte",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/translator.zip",
+      "sha256": "9e86cfed3fa131613f970ae137df7fe2845dab3bfccf0c10e94f1ce6d2c61f99"
+    },
+    {
+      "id": "clipboard-history",
+      "name": "Clipboard History",
+      "version": "1.0.0",
+      "description": "Historique des textes ajoutés via les commandes du plugin",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/clipboard-history.zip",
+      "sha256": "e37410d3dd941dc658128760d8f0b44e89db632c743c2f7f877b99681e5f3709"
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "version": "1.0.0",
+      "description": "Météo et prévisions",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/weather.zip",
+      "sha256": "161e2302b447e70b13a08f9e360e32339c92ba451f7d255246fab1034526c047"
+    },
+    {
+      "id": "minuteur",
+      "name": "Minuteur",
+      "version": "1.0.0",
+      "description": "Minuteur",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/minuteur.zip",
+      "sha256": "02cbdd2df7f800db91157354d02ec1e138ec8a98a96b07a52dfebfa413fec84d"
+    },
+    {
+      "id": "todo-manager",
+      "name": "Todo Manager",
+      "version": "1.0.0",
+      "description": "Gestionnaire de tâches",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/todo-manager.zip",
+      "sha256": "19ccaa1f5d38c6deb04af8c5a6301b14cbd595b04e4cd74247ce456009256a90"
+    },
+    {
+      "id": "quick-notes",
+      "name": "Quick Notes",
+      "version": "1.0.0",
+      "description": "Prise de notes rapide",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/quick-notes.zip",
+      "sha256": "f08a3052c40d9522904addfb12312ba6eb541445aadf14ff50b3d9f6307018ec"
+    },
+    {
+      "id": "app-tracker",
+      "name": "App Tracker",
+      "version": "1.0.0",
+      "description": "Suivi des applications",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/app-tracker.zip",
+      "sha256": "156dc084e1dd3581a9027b93a919704f76d680445b91247c8b46c56ddaf1589d"
+    },
+    {
+      "id": "command-explorer",
+      "name": "Command Explorer",
+      "version": "1.0.0",
+      "description": "Exploration des commandes disponibles",
+      "download_url": "https://github.com/creeper564/rust-app-plugin/blob/main/command-explorer.zip",
+      "sha256": "016382bb6e55a74d99b565e2b3ec917f1c0e529b0f210a2d51ec59abd3b1760f"
+    }
+  ]
+}
